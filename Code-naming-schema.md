@@ -1,6 +1,6 @@
 # Code Naming Schema
 
-Each website / collection in the BTAA Geoportal has an alphanumeric code. This code is also added to each metadata record to facilitate administrative tasks and for grouping items by their source. Some of the Codes are randomly generated strings, but most are constructed with an administrative schema described below:
+Each harvest source in the BTAA Geoportal is assigned an alphanumeric code. This code is added to each metadata record in a set to facilitate administrative tasks and for grouping items by their source. Some of the Codes are randomly generated strings, but most are constructed with an administrative schema described below:
 
 | First part of string | Contributing institution |
 | --- | ----------- |
@@ -21,6 +21,11 @@ Each website / collection in the BTAA Geoportal has an alphanumeric code. This c
 | 15 | Northwestern University |
 | 16 | University of Washington |
 | 17 | University of Oregon |
+| 20 | OpenGeoMetadata Contributor|
+| 999| Licensed databases|
+| 1000 | Federal Agency |
+
+
 
 | Second part of string | Type of organization hosting the datasests |
 | --- | ----------- |
