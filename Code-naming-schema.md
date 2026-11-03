@@ -21,6 +21,7 @@ Each harvest source in the BTAA Geoportal is assigned an alphanumeric code. This
 | 15 | Northwestern University |
 | 16 | University of Washington |
 | 17 | University of Oregon |
+| 18 | University of Southern California |
 | 20 | OpenGeoMetadata Contributor|
 | 999| Licensed databases|
 | 1000 | Federal Agency |
